@@ -5941,15 +5941,16 @@
       "ecosystem": "open-source",
       "category": "sdk",
       "url": "https://github.com/resemble-ai/chatterbox",
-      "description": "Resemble AI open-source text-to-speech family with zero-shot voice cloning and emotion control.",
+      "description": "Retired Resemble AI open-source TTS archive (MIT, zero-shot voice cloning). README notes as of August 2026 it is retired research and no longer maintained or supported.",
       "tags": [
         "text-to-speech",
         "voice-cloning",
-        "voice"
+        "voice",
+        "deprecated"
       ],
       "added_date": "2026-12-18",
       "updated_date": "2026-12-18",
-      "status": "active"
+      "status": "deprecated"
     },
     {
       "id": "fish-speech",
@@ -7126,7 +7127,7 @@
       "ecosystem": "cross-ecosystem",
       "category": "cli",
       "url": "https://github.com/vercel-labs/skills",
-      "description": "The open agent skills installer (`npx skills`) that finds, installs, and updates Agent Skills across Claude Code, Codex, Cursor, and dozens of other agents.",
+      "description": "Vercel's `npx skills` CLI to install and update Agent Skills across Claude Code, Codex, Cursor and 70+ agents. Safety: install by full owner/repo from vendor docs, not skills.sh lists; avoid -y; disabling telemetry also skips audits; suspect skills bundling node_modules.",
       "tags": [
         "skill-installer",
         "agent-skills",
@@ -9271,7 +9272,7 @@
       "ecosystem": "openai",
       "category": "cli",
       "url": "https://github.com/openai/codex-security",
-      "description": "OpenAI's official Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities in codebases.",
+      "description": "OpenAI's open-source application-security harness: the `cs` CLI, a TypeScript SDK, a Codex plugin with 25 security skills (scanning, threat modeling, validation, fixes), and a GitHub Action, for finding, validating, and fixing vulnerabilities.",
       "tags": [
         "openai",
         "codex",
@@ -9290,16 +9291,16 @@
       "ecosystem": "openai",
       "category": "skill",
       "url": "https://github.com/openai/skills",
-      "description": "Official OpenAI Skills Catalog for Codex providing reusable agent skills, workflows, and domain instructions.",
+      "description": "Deprecated Codex skills catalog, superseded by openai/plugins. Still holds 44 SKILL.md skills: 5 in skills/.system (skill-creator, skill-installer, imagegen...) and 39 in skills/.curated (Figma, Playwright, deploy, security, Notion...); .experimental is empty.",
       "tags": [
         "openai",
         "codex",
         "skills",
-        "workflows"
+        "deprecated"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
-      "status": "active"
+      "status": "deprecated"
     },
     {
       "id": "openai-mcpfs",
@@ -9308,12 +9309,13 @@
       "ecosystem": "openai",
       "category": "mcp",
       "url": "https://github.com/openai/mcpfs",
-      "description": "OpenAI's Model Context Protocol filesystem tools server providing structured file inspection and manipulation primitives for agents.",
+      "description": "OpenAI Rust developer demo that mounts one or more MCP servers as a read-only filesystem (Linux FUSE locally, or virtio-fs for a VM guest), so resources and skills are read with Unix tools and each tool runs as a shell command. Marked not production ready.",
       "tags": [
         "openai",
         "mcp",
-        "filesystem",
-        "tools"
+        "fuse",
+        "virtio-fs",
+        "rust"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9326,12 +9328,13 @@
       "ecosystem": "claude",
       "category": "plugin",
       "url": "https://github.com/anthropics/knowledge-work-plugins",
-      "description": "Official open-source repository of Anthropic plugins built for knowledge workers using Claude Cowork and Claude workflows.",
+      "description": "Anthropic plugin marketplace for Claude Cowork/Code: 17 role plugins (sales, finance, legal, data, engineering, HR, small-business...) plus 5 in partner-built/, bundling skills, slash commands and MCP connectors; marketplace.json lists 123 plugins, many external.",
       "tags": [
         "anthropic",
         "claude",
         "plugins",
-        "knowledge-work"
+        "cowork",
+        "marketplace"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9344,16 +9347,17 @@
       "ecosystem": "claude",
       "category": "plugin",
       "url": "https://github.com/anthropics/claude-plugins-community",
-      "description": "Anthropic's official community plugin marketplace mirror for Claude Cowork and Claude Code extensions.",
+      "description": "Deprecated read-only mirror of Claude's community plugin marketplace: marketplace.json lists 2,272 plugins synced nightly from Anthropic's review; only 6 plugin folders are in the repo. README says it will be archived and deleted; use claude.ai/plugins.",
       "tags": [
         "anthropic",
         "claude-code",
         "plugins",
-        "marketplace"
+        "marketplace",
+        "deprecated"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
-      "status": "active"
+      "status": "deprecated"
     },
     {
       "id": "mcp-ext-skills",
@@ -9362,7 +9366,7 @@
       "ecosystem": "cross-ecosystem",
       "category": "mcp",
       "url": "https://github.com/modelcontextprotocol/ext-skills",
-      "description": "Official Model Context Protocol extension for discovering and distributing Agent Skills through MCP primitives, maintained by the Skills Over MCP Working Group.",
+      "description": "Spec repo for the MCP Skills extension (io.modelcontextprotocol/skills, SEP-2640, Beta): how servers expose Agent Skills as MCP resources under skill:// URIs, plus the Skills Over MCP Working Group's decision log and rationale. Spec only, no server code.",
       "tags": [
         "mcp",
         "skills",
@@ -9380,10 +9384,10 @@
       "ecosystem": "cross-ecosystem",
       "category": "mcp",
       "url": "https://github.com/modelcontextprotocol/mcpb",
-      "description": "Official Model Context Protocol Desktop Extensions packaging format enabling one-click local MCP server installation in desktop AI apps.",
+      "description": "MCP Bundles (MCPB, formerly DXT/Desktop Extensions): zip archives of a local MCP server plus manifest.json for one-click install. Holds the manifest spec, the `mcpb` CLI (@anthropic-ai/mcpb), loader code used by Claude desktop, and example bundles.",
       "tags": [
         "mcp",
-        "desktop",
+        "mcpb",
         "extensions",
         "packaging"
       ],
@@ -9398,7 +9402,7 @@
       "ecosystem": "cross-ecosystem",
       "category": "sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "description": "Official Rust SDK for building high-performance Model Context Protocol servers and clients.",
+      "description": "Official Rust MCP SDK (RMCP) built on tokio: the `rmcp` core crate plus `rmcp-macros` for tool implementations, implementing spec 2026-07-28 while staying compatible with 2025-11-25, for building MCP servers and clients.",
       "tags": [
         "mcp",
         "rust",
@@ -9416,7 +9420,7 @@
       "ecosystem": "open-source",
       "category": "framework",
       "url": "https://github.com/microsoft/FreeHand",
-      "description": "Minimalist agent harness from Microsoft applying the bitter lesson: removes preset workflows and equips frontier models with a single bash tool.",
+      "description": "Alpha Microsoft agent harness giving a frontier model a ~200-word runtime description, one `bash` tool, and control of its own context; CLI, web UI and desktop app. No sandbox: commands run with your permissions; weaker models do better with traditional harnesses.",
       "tags": [
         "microsoft",
         "harness",
@@ -9434,12 +9438,13 @@
       "ecosystem": "open-source",
       "category": "engine",
       "url": "https://github.com/deepseek-ai/DeepInfer",
-      "description": "High-performance, large-scale inference framework built by DeepSeek for serving DeepSeek models efficiently.",
+      "description": "DeepSeek's offline inference framework, described as powering its production services; this release supports only DeepSeek-V4.1-Flash on NVIDIA SM100 GPUs or Ascend 950 NPUs, and omits the KV cache and prefill/decode disaggregation a full service needs.",
       "tags": [
         "deepseek",
         "inference",
-        "serving",
-        "performance"
+        "offline-inference",
+        "moe",
+        "ascend"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9452,13 +9457,13 @@
       "ecosystem": "open-source",
       "category": "engine",
       "url": "https://github.com/JustVugg/colibri",
-      "description": "Hierarchical inference engine for frontier MoE models placing hot experts on GPU (CUDA/Vulkan), warm experts in RAM, and cold experts streamed from NVMe.",
+      "description": "Pure-C local engine for very large MoE models on modest hardware (8 GB RAM minimum): keeps hot experts in VRAM/RAM and streams the rest from disk, with optional CUDA, Vulkan, HIP and Metal backends, 13 model engines, a desktop shell and OpenAI-compatible server.",
       "tags": [
         "moe",
         "inference",
-        "cuda",
-        "vulkan",
-        "nvme"
+        "pure-c",
+        "local-models",
+        "expert-offloading"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9471,12 +9476,13 @@
       "ecosystem": "open-source",
       "category": "engine",
       "url": "https://github.com/Niko1221/Strata",
-      "description": "Cross-platform local inference engine for running large AI models on consumer Intel, AMD, and Nvidia hardware across Windows, Linux, and macOS.",
+      "description": "Local AI app (desktop and terminal) with its own engine for chat, code and images on Windows, Linux and macOS; runs GGUF packs for Qwen, Muse-Glimmer, Hy4-Flash and others on NVIDIA, AMD, Intel Arc and Apple Silicon, with OpenAI/Anthropic-compatible APIs.",
       "tags": [
         "local-models",
         "inference",
-        "cross-platform",
-        "gpu"
+        "desktop-app",
+        "gpu",
+        "gguf"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9489,12 +9495,12 @@
       "ecosystem": "cross-ecosystem",
       "category": "cli",
       "url": "https://github.com/rtk-ai/rtk",
-      "description": "Zero-dependency single-binary Rust CLI proxy that reduces LLM token consumption by 60–90% on common developer terminal commands.",
+      "description": "Rust CLI that hooks into 18 coding agents (Claude Code, Cursor, Copilot, etc.) to rewrite shell commands and compress their output; claims up to 90% less command output, not total tokens or cost. Full edition adds a pipeline engine; a separate proxy daemon is BUSL-1.1.",
       "tags": [
         "rust",
         "cli",
         "token-optimization",
-        "proxy"
+        "hooks"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9507,11 +9513,12 @@
       "ecosystem": "cross-ecosystem",
       "category": "skill",
       "url": "https://github.com/janestreet/agent_skills",
-      "description": "Open-source collection of production-tested agent skills published by Jane Street.",
+      "description": "Jane Street's agent skills repo, which currently holds exactly one skill: socratic-tutor, a strict personal tutor that runs a diagnostic, tracks 4-10 subskills on a 0-5 skill map, asks one question at a time, interleaves spaced review, and ends with a final assessment.",
       "tags": [
         "agent-skills",
-        "engineering",
-        "workflows"
+        "tutoring",
+        "socratic-method",
+        "education"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9524,7 +9531,7 @@
       "ecosystem": "cross-ecosystem",
       "category": "skill",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "Library of Agent Skills from Google Labs following the Agent Skills open standard for use with the Stitch MCP server.",
+      "description": "16 Agent Skills for Google Stitch in three skill-only plugins: stitch-design (generate designs, extract HTML/DESIGN.md), stitch-build (React, shadcn/ui, React Native, Remotion) and stitch-utilities (design-md, prompts, stitch-loop). Requires the Stitch MCP server.",
       "tags": [
         "google-labs",
         "agent-skills",
@@ -9542,13 +9549,13 @@
       "ecosystem": "open-source",
       "category": "mcp",
       "url": "https://github.com/xerj-org/xerj",
-      "description": "Single-binary Rust AI search engine and MCP server indexing code, docs, logs, JSONL/CSV, and PDFs for hybrid BM25 full-text and vector search.",
+      "description": "Single-binary Rust search engine with an Elasticsearch-compatible API: `xerj autoindex` indexes code, docs, logs, JSONL/CSV, PDFs and SQLite for BM25, vector and hybrid search, with agent memory (/_memory), MCP access, and the built-in XERJ Query-1.5 facts model.",
       "tags": [
-        "mcp",
         "rust",
         "search",
         "bm25",
-        "vector-search"
+        "vector-search",
+        "elasticsearch"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
@@ -9561,7 +9568,7 @@
       "ecosystem": "cross-ecosystem",
       "category": "mcp",
       "url": "https://github.com/apify/apify-mcp-server",
-      "description": "Official Apify MCP server enabling AI agents to extract structured data from websites, search engines, maps, e-commerce, and social platforms.",
+      "description": "Apify's MCP server (hosted at mcp.apify.com with OAuth, or local stdio via npm @apify/actors-mcp-server) that lets agents search Apify Store, inspect and run its Actors for scraping, web search, maps, e-commerce and social data, and read structured results.",
       "tags": [
         "mcp",
         "web-scraping",
@@ -9579,12 +9586,12 @@
       "ecosystem": "claude",
       "category": "repo",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "description": "From-scratch nano Claude Code-style agent harness built around bash tooling as an educational reference for harness engineering.",
+      "description": "17-lesson course on agent harness engineering modeled on Claude Code: each chapter (agent loop, tool use, permissions, hooks, todos, subagents, skill loading, compaction, memory, tasks, cron, teams, MCP) adds one mechanism in Python code.py, ending in an integrated harness.",
       "tags": [
         "claude-code",
         "harness",
-        "bash",
-        "education"
+        "education",
+        "tutorial"
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
