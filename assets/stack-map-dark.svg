@@ -26,7 +26,7 @@
   <rect x="34" y="78" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="46" y="103" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Local Models</text>
   <rect x="247" y="86" width="28" height="22" rx="11" fill="#1E3A5F"/>
-  <text x="261.0" y="102" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">33</text>
+  <text x="261.0" y="102" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">36</text>
   <rect x="34" y="124" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="46" y="149" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Training</text>
   <rect x="247" y="132" width="28" height="22" rx="11" fill="#1E3A5F"/>
@@ -47,15 +47,15 @@
   <rect x="331" y="78" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="343" y="103" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">MCPs</text>
   <rect x="544" y="86" width="28" height="22" rx="11" fill="#1E3A5F"/>
-  <text x="558.0" y="102" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">38</text>
+  <text x="558.0" y="102" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">43</text>
   <rect x="331" y="124" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="343" y="149" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Skills</text>
   <rect x="544" y="132" width="28" height="22" rx="11" fill="#1E3A5F"/>
-  <text x="558.0" y="148" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">48</text>
+  <text x="558.0" y="148" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">53</text>
   <rect x="331" y="170" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="343" y="195" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SDKs &amp; APIs</text>
   <rect x="544" y="178" width="28" height="22" rx="11" fill="#1E3A5F"/>
-  <text x="558.0" y="194" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">39</text>
+  <text x="558.0" y="194" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">40</text>
   <path d="M594.0 158.0 L605.0 166.0 L594.0 174.0" fill="none" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="614" y="18" width="269" height="296" rx="14" fill="#0E1C30" stroke="#1E3A5F" stroke-width="1.2"/>
   <rect x="614" y="18" width="269" height="4" rx="2" fill="#A78BFA"/>
@@ -64,15 +64,15 @@
   <rect x="628" y="78" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="640" y="103" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Coding Agents</text>
   <rect x="841" y="86" width="28" height="22" rx="11" fill="#1E3A5F"/>
-  <text x="855.0" y="102" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">36</text>
+  <text x="855.0" y="102" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">37</text>
   <rect x="628" y="124" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="640" y="149" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Harness</text>
   <rect x="841" y="132" width="28" height="22" rx="11" fill="#1E3A5F"/>
-  <text x="855.0" y="148" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">44</text>
+  <text x="855.0" y="148" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">46</text>
   <rect x="628" y="170" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="640" y="195" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Agentic Tooling</text>
   <rect x="841" y="178" width="28" height="22" rx="11" fill="#1E3A5F"/>
-  <text x="855.0" y="194" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">29</text>
+  <text x="855.0" y="194" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">30</text>
   <rect x="628" y="216" width="241" height="38" rx="10" fill="#13283F" stroke="#234066" stroke-width="1"/>
   <text x="640" y="241" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Frameworks</text>
   <rect x="841" y="224" width="28" height="22" rx="11" fill="#1E3A5F"/>

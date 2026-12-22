@@ -3,6 +3,12 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-22
+
+### Added
+
+- 18 live-verified entries: Codex Security in Coding Agents & AI IDEs; OpenAI Codex Skills, Anthropic Knowledge Work Plugins, Claude Community Plugins, Jane Street Agent Skills, and Stitch Skills in Skills & Plugins; OpenAI mcpfs, MCP Skills Extension (ext-skills), MCP Desktop Extensions (mcpb), xerj, and Apify MCP Server in MCPs & Protocol Tools; MCP Rust SDK in SDKs & APIs; Microsoft FreeHand and learn-claude-code in Harness Engineering; DeepInfer, Colibri, and Strata in Local Models & Inference; rtk in Agentic Tooling & Memory.
+
 ## 2026-12-21
 
 ### Added
