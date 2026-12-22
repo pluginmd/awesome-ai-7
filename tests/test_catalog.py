@@ -377,19 +377,21 @@ class RenderTests(unittest.TestCase):
         rendered = catalog.render_readme(data)
         self.assertTrue(rendered.startswith('<a id="top"></a>\n'))
         self.assertIn('<div align="center">', rendered)
-        self.assertIn('<picture>', rendered)
         self.assertIn(
-            '<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">',
+            '<img alt="Awesome AI" src="assets/banner.jpg" width="100%">',
             rendered,
         )
-        self.assertIn(
-            '<source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">',
-            rendered,
+        self.assertTrue(
+            rendered.startswith(
+                '<a id="top"></a>\n\n'
+                '<div align="center">\n\n'
+                '<img alt="Awesome AI" src="assets/banner.jpg" width="100%">\n'
+            )
         )
-        self.assertIn(
-            '<img alt="awesome-ai" src="assets/banner-light.svg" width="100%">',
-            rendered,
-        )
+        self.assertNotIn("banner-dark.svg", rendered)
+        self.assertNotIn("banner-light.svg", rendered)
+        self.assertNotIn("<h1>", rendered)
+        self.assertIn("<picture>", rendered)
         self.assertIn("https://awesome.re/badge-flat2.svg", rendered)
         self.assertIn("https://awesome.re", rendered)
         self.assertIn("style=flat-square", rendered)
@@ -442,20 +444,12 @@ class RenderTests(unittest.TestCase):
         self.assertEqual(len(set(icons)), 16)
         self.assertTrue(all(icon.strip() for icon in icons))
 
-    def test_banner_svg_assets_exist_and_are_self_contained(self) -> None:
-        for name in ("banner-dark.svg", "banner-light.svg"):
-            path = catalog.ROOT / "assets" / name
-            self.assertTrue(path.is_file(), path)
-            text = path.read_text(encoding="utf-8")
-            self.assertIn('viewBox="0 0 1200 260"', text)
-            self.assertIn("awesome-ai", text)
-            self.assertIn(
-                "Curated Directory of AI Engineering Tools, Models &amp; Infrastructure",
-                text,
-            )
-            self.assertNotIn("@import", text)
-            self.assertNotIn("fonts.googleapis", text)
-            self.assertNotIn("<script", text.lower())
+    def test_banner_jpg_asset_exists(self) -> None:
+        path = catalog.BANNER_JPG
+        self.assertTrue(path.is_file(), path)
+        self.assertGreater(path.stat().st_size, 1024)
+        header = path.read_bytes()[:3]
+        self.assertEqual(header, b"\xff\xd8\xff")
 
     def test_stack_map_svgs_are_generated_left_to_right(self) -> None:
         data = catalog.load_json(catalog.CATALOG_PATH)
@@ -573,14 +567,15 @@ class RenderTests(unittest.TestCase):
             self.assertNotIn(phrase, readme)
         self.assertNotIn("```mermaid", readme)
         self.assertNotIn("flowchart TB", readme)
+        self.assertIn('src="assets/banner.jpg"', readme)
+        self.assertIn('alt="Awesome AI"', readme)
         self.assertIn('srcset="assets/stack-map-dark.svg"', readme)
         self.assertIn('srcset="assets/stack-map-light.svg"', readme)
         self.assertIn('src="assets/stack-map-light.svg"', readme)
         for key, title, _blurb, icon in catalog.SECTIONS:
             self.assertIn(f'<a id="{key}"></a>', readme)
             self.assertIn(f"## {icon} {title}", readme)
-        self.assertTrue((catalog.ROOT / "assets" / "banner-dark.svg").is_file())
-        self.assertTrue((catalog.ROOT / "assets" / "banner-light.svg").is_file())
+        self.assertTrue(catalog.BANNER_JPG.is_file())
         self.assertTrue(catalog.STACK_MAP_DARK.is_file())
         self.assertTrue(catalog.STACK_MAP_LIGHT.is_file())
 

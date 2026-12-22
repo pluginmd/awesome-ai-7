@@ -2,11 +2,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="awesome-ai" src="assets/banner-light.svg" width="100%">
-</picture>
+<img alt="Awesome AI" src="assets/banner.jpg" width="100%">
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Entries](https://img.shields.io/badge/545%20entries-2563EB?style=flat-square)](#explore)

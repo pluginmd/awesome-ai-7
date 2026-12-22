@@ -126,8 +126,7 @@ SECTIONS: list[tuple[str, str, str, str]] = [
 
 REPO_SLUG = "will-garrett/awesome-ai"
 WORKFLOW_FILE = "validate.yml"
-BANNER_DARK = ROOT / "assets" / "banner-dark.svg"
-BANNER_LIGHT = ROOT / "assets" / "banner-light.svg"
+BANNER_JPG = ROOT / "assets" / "banner.jpg"
 STACK_MAP_DARK = ROOT / "assets" / "stack-map-dark.svg"
 STACK_MAP_LIGHT = ROOT / "assets" / "stack-map-light.svg"
 SVG_FONT = (
@@ -595,11 +594,7 @@ def _hero_lines(entries: list[dict], section_count: int) -> list[str]:
         "",
         '<div align="center">',
         "",
-        "<picture>",
-        '  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">',
-        '  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">',
-        '  <img alt="awesome-ai" src="assets/banner-light.svg" width="100%">',
-        "</picture>",
+        '<img alt="Awesome AI" src="assets/banner.jpg" width="100%">',
         "",
         "[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)",
         f"[![Entries]({entries_badge})](#explore)",
@@ -977,9 +972,10 @@ def validate_repository(root: Path | None = None) -> list[str]:
     else:
         errors.append("CHANGELOG.md: missing")
     errors.extend(sync_errors(data))
-    for banner in (BANNER_DARK, BANNER_LIGHT):
-        if not banner.is_file():
-            errors.append(f"{banner.relative_to(ROOT)}: missing banner asset")
+    if not BANNER_JPG.is_file():
+        errors.append(f"{BANNER_JPG.relative_to(ROOT)}: missing banner asset")
+    elif BANNER_JPG.stat().st_size < 1024:
+        errors.append(f"{BANNER_JPG.relative_to(ROOT)}: banner asset looks empty")
     return errors
 
 
